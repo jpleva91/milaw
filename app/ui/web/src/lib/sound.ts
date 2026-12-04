@@ -41,7 +41,18 @@ type Voice =
   | "error"
 
 const storageKey = "spec01:sound"
-let enabled = typeof localStorage === "undefined" || localStorage.getItem(storageKey) !== "off"
+// Sound is on unless it was turned off. Where the browser blocks site storage,
+// reading it throws rather than returning nothing, and this runs as the page
+// loads: the sound stays on and the page still comes up.
+function savedPreference() {
+  try {
+    return localStorage.getItem(storageKey) !== "off"
+  } catch {
+    return true
+  }
+}
+
+let enabled = savedPreference()
 const listeners = new Set<(on: boolean) => void>()
 
 function soundEnabled() {
