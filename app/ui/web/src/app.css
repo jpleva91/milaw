@@ -197,8 +197,17 @@ body,
     white-space: pre-wrap;
   }
 
-  & [data-row="error"] {
+  & [data-row="error"],
+  & [data-row="tool-result"][data-status="error"] {
     color: #ff7a66;
+  }
+
+  & [data-local-notice] {
+    margin: 0 0 12px;
+    padding: 6px 8px;
+    border: 1px dashed #8a6d2f;
+    color: #e0b85c;
+    font-size: 12px;
   }
 
   & [data-row="note"],

@@ -60,6 +60,19 @@ function TranscriptRow({ row }: { row: Row }) {
       </li>
     )
   }
+  if (row.kind === "tool-result") {
+    return (
+      <li data-row="tool-result" data-status={row.status}>
+        <span data-mark aria-hidden>
+          {row.status === "error" ? "!" : "="}
+        </span>
+        <div>
+          <span data-args>{row.status === "error" ? "tool error: " : "tool result: "}</span>
+          {row.text || "(empty)"}
+        </div>
+      </li>
+    )
+  }
   if (row.kind === "text") {
     return (
       <li data-row="text" data-live={row.live || undefined}>
@@ -103,6 +116,12 @@ function Transcript({ session }: { session: Session }) {
         pinned.current = el.scrollHeight - el.scrollTop - el.clientHeight < 60
       }}
     >
+      {session.restored ? (
+        <p data-local-notice role="note">
+          Local copy. This transcript was restored from this browser&apos;s storage. The agent keeps its memory of a session in its own
+          process, so it may not remember these messages, for example after it restarts.
+        </p>
+      ) : null}
       {session.rows.length ? (
         <ol>
           {session.rows.map((row, i) => (
@@ -211,6 +230,11 @@ function App() {
           <Lcd tag="Sec" size="sm">
             <LcdDigits value={String(elapsed).padStart(3, " ")} ghost="888" />
           </Lcd>
+          {session.restored ? (
+            <Badge tone="warning">
+              <span title="Transcript restored from this browser's storage; the agent may not remember it">Local copy</span>
+            </Badge>
+          ) : null}
           <Badge tone={status.tone}>{status.text}</Badge>
         </div>
       </Module>

@@ -1,5 +1,9 @@
 // Reads the AgentCore runtime's SSE response: `data: {"event": {...}}` frames
-// carrying Bedrock Converse stream events, or `data: {"error": ...}`.
+// carrying Bedrock Converse stream events, `data: {"error": ...}`, and
+// Strands tool results, `data: {"message": {"role": "user", "content":
+// [{"toolResult": {...}}]}}`. app/agent/main.py currently forwards only the
+// `event` frames, so the agent does not send tool results yet; they are read
+// here so they show when it does.
 
 const SESSION_HEADER = "X-Amzn-Bedrock-AgentCore-Runtime-Session-Id"
 
@@ -8,36 +12,55 @@ type AgentEvent =
   | { type: "text"; text: string }
   | { type: "tool-start"; name: string }
   | { type: "tool-input"; text: string }
+  | { type: "tool-result"; status: string; text: string }
   | { type: "block-stop" }
   | { type: "usage"; input: number; output: number }
   | { type: "error"; message: string }
 
-function parseFrame(data: string): AgentEvent | null {
+function toolResultText(content: unknown) {
+  if (!Array.isArray(content)) return ""
+  return content
+    .map((block: any) => (typeof block?.text === "string" ? block.text : block?.json !== undefined ? JSON.stringify(block.json) : ""))
+    .filter(Boolean)
+    .join("\n")
+}
+
+function parseFrame(data: string): AgentEvent[] {
   let msg: any
   try {
     msg = JSON.parse(data)
   } catch {
-    return null
+    return []
   }
-  if (msg.error) return { type: "error", message: `${msg.error_type || "Error"}: ${msg.error}` }
+  if (!msg || typeof msg !== "object") return []
+  if (msg.error) return [{ type: "error", message: `${msg.error_type || "Error"}: ${msg.error}` }]
+  if (msg.message && Array.isArray(msg.message.content)) {
+    return msg.message.content
+      .filter((block: any) => block?.toolResult)
+      .map((block: any) => ({
+        type: "tool-result" as const,
+        status: String(block.toolResult.status || "success"),
+        text: toolResultText(block.toolResult.content),
+      }))
+  }
   const ev = msg.event
-  if (!ev) return null
+  if (!ev) return []
   if (ev.contentBlockStart) {
     const tool = ev.contentBlockStart.start?.toolUse
-    return tool ? { type: "tool-start", name: String(tool.name) } : null
+    return tool ? [{ type: "tool-start", name: String(tool.name) }] : []
   }
   if (ev.contentBlockDelta) {
     const d = ev.contentBlockDelta.delta || {}
-    if (d.reasoningContent?.text) return { type: "thinking", text: d.reasoningContent.text }
-    if (typeof d.text === "string") return { type: "text", text: d.text }
-    if (d.toolUse) return { type: "tool-input", text: d.toolUse.input || "" }
-    return null
+    if (d.reasoningContent?.text) return [{ type: "thinking", text: d.reasoningContent.text }]
+    if (typeof d.text === "string") return [{ type: "text", text: d.text }]
+    if (d.toolUse) return [{ type: "tool-input", text: d.toolUse.input || "" }]
+    return []
   }
-  if (ev.contentBlockStop) return { type: "block-stop" }
+  if (ev.contentBlockStop) return [{ type: "block-stop" }]
   if (ev.metadata?.usage) {
-    return { type: "usage", input: ev.metadata.usage.inputTokens || 0, output: ev.metadata.usage.outputTokens || 0 }
+    return [{ type: "usage", input: ev.metadata.usage.inputTokens || 0, output: ev.metadata.usage.outputTokens || 0 }]
   }
-  return null
+  return []
 }
 
 // Sends one prompt and calls onEvent for each event until the stream closes.
@@ -82,11 +105,10 @@ async function invokeAgent(sessionId: string, prompt: string, signal: AbortSigna
         .join("\n")
       if (!data) continue
       received++
-      const event = parseFrame(data)
-      if (event) onEvent(event)
+      for (const event of parseFrame(data)) onEvent(event)
     }
   }
   if (!received) onEvent({ type: "error", message: "The agent closed the stream without sending anything." })
 }
 
-export { invokeAgent, type AgentEvent }
+export { invokeAgent, parseFrame, type AgentEvent }

@@ -7,5 +7,5 @@ export default defineConfig({
   plugins: [react()],
   resolve: { alias: { "@": fileURLToPath(new URL("./src", import.meta.url)) } },
   build: { outDir: "../dist", emptyOutDir: true },
-  server: { proxy: { "/invocations": process.env.UPSTREAM || "http://127.0.0.1:8080" } },
+  server: { proxy: { "/invocations": process.env.UPSTREAM || "http://127.0.0.1:8081" } },
 })

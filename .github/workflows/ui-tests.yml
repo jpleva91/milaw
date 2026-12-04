@@ -1,0 +1,37 @@
+name: UI tests
+
+on:
+  pull_request:
+    paths:
+      - "app/ui/**"
+      - ".github/workflows/ui-tests.yml"
+  push:
+    branches: [main]
+    paths:
+      - "app/ui/**"
+      - ".github/workflows/ui-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+          cache-dependency-path: app/ui/web/package-lock.json
+      - name: Server tests
+        run: node --test app/ui/test/
+      - name: Install page dependencies
+        working-directory: app/ui/web
+        run: npm ci
+      - name: Typecheck
+        working-directory: app/ui/web
+        run: npm run typecheck
+      - name: Page tests
+        working-directory: app/ui/web
+        run: npm test

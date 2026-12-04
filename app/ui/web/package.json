@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
+    "test": "node --import ./test/register.mjs --test \"test/*.test.ts\"",
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {

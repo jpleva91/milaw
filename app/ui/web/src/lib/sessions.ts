@@ -1,12 +1,19 @@
 // Chat sessions. Each has its own AgentCore session id, so the agent keeps a
 // separate conversation for each; transcripts are kept in localStorage. A
 // run belongs to its session and keeps streaming while another is on screen.
+//
+// The agent's memory of a session lives in its own process (local dev) and is
+// gone when it restarts, while the browser keeps the transcript. The page
+// cannot ask the agent what it still remembers, so a session whose transcript
+// came back from localStorage is marked `restored`, and the page says the
+// agent may not remember it.
 import { invokeAgent } from "@/lib/agent-stream"
 
 type Row =
   | { kind: "user" | "text" | "error" | "note"; text: string; live?: boolean }
   | { kind: "think"; text: string; secs?: number; live?: boolean }
   | { kind: "tool"; name: string; text: string; live?: boolean }
+  | { kind: "tool-result"; status: string; text: string; live?: boolean }
 
 type Session = {
   id: string
@@ -19,6 +26,8 @@ type Session = {
   failed: boolean
   startedAt: number
   lastSeconds: number
+  // The transcript was loaded from localStorage, not built in this page load.
+  restored: boolean
 }
 
 type State = { sessions: Session[]; activeId: string; next: number }
@@ -34,7 +43,7 @@ function newSessionId() {
 }
 
 function blank(n: number, id = newSessionId()): Session {
-  return { id, label: `S${n}`, rows: [], tokensIn: 0, tokensOut: 0, busy: false, streaming: false, failed: false, startedAt: 0, lastSeconds: 0 }
+  return { id, label: `S${n}`, rows: [], tokensIn: 0, tokensOut: 0, busy: false, streaming: false, failed: false, startedAt: 0, lastSeconds: 0, restored: false }
 }
 
 function load(): State {
@@ -45,6 +54,7 @@ function load(): State {
         ...blank(0, s.id),
         label: s.label,
         rows: Array.isArray(s.rows) ? s.rows : [],
+        restored: Array.isArray(s.rows) && s.rows.length > 0,
         tokensIn: s.tokensIn || 0,
         tokensOut: s.tokensOut || 0,
       }))
@@ -190,6 +200,9 @@ async function send(id: string, prompt: string) {
       } else if (event.type === "tool-input") {
         const row = last()
         if (row?.kind === "tool") row.text += event.text
+      } else if (event.type === "tool-result") {
+        close()
+        turn.push({ kind: "tool-result", status: event.status, text: event.text })
       } else if (event.type === "block-stop") close()
       else if (event.type === "usage") {
         tokensIn += event.input

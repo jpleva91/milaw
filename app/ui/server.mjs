@@ -4,7 +4,10 @@
 // headers). Build the page first: (cd app/ui/web && npm install && npm run build)
 //
 //   node app/ui/server.mjs
-//   PORT=8090 HOST=127.0.0.1 UPSTREAM=http://127.0.0.1:8080 node app/ui/server.mjs
+//   PORT=8090 HOST=127.0.0.1 UPSTREAM=http://127.0.0.1:8081 node app/ui/server.mjs
+//
+// The defaults are shown above: the page on 127.0.0.1:8090, and the agent at
+// `agentcore dev` on 127.0.0.1:8081.
 
 import http from "node:http";
 import { readFile } from "node:fs/promises";
@@ -13,7 +16,7 @@ import { fileURLToPath } from "node:url";
 
 const PORT = Number(process.env.PORT || 8090);
 const HOST = process.env.HOST || "127.0.0.1";
-const UPSTREAM = new URL(process.env.UPSTREAM || "http://127.0.0.1:8080");
+const UPSTREAM = new URL(process.env.UPSTREAM || "http://127.0.0.1:8081");
 const SESSION_HEADER = "x-amzn-bedrock-agentcore-runtime-session-id";
 const MAX_BODY = 1024 * 1024;
 const DIST = fileURLToPath(new URL("./dist", import.meta.url));
