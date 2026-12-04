@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "agent"
 version = "0.1.0"
-description = "AgentCore Runtime Application using Strands SDK"
+description = "Michigan home-buying guide: a Strands agent on the AgentCore Runtime"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [

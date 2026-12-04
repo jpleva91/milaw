@@ -1,6 +1,6 @@
 from functools import lru_cache
 
-from strands import Agent, tool
+from strands import Agent
 from strands.agent.conversation_manager.null_conversation_manager import NullConversationManager
 from bedrock_agentcore.runtime import BedrockAgentCoreApp
 from model.load import load_model
@@ -41,16 +41,8 @@ Limits:
 - If a deadline is today or has already passed, say that plainly and direct the user to their agent, the title company, or a Michigan real estate attorney now.
 """
 
-# Define a collection of tools used by the model
+# The tools the model can call. There are none yet.
 tools = []
-
-# Define a simple function tool
-@tool
-def add_numbers(a: int, b: int) -> int:
-    """Return the sum of two numbers"""
-    return a + b
-
-tools.append(add_numbers)
 
 def _make_conversation_manager():
     return NullConversationManager()

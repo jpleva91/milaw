@@ -16,7 +16,7 @@ def _agentcore_identity_api_key_provider(api_key: str) -> str:
 def _get_api_key() -> str:
     """
     Uses AgentCore Identity for API key management in deployed environments.
-    For local development, run via 'agentcore dev' which loads agentcore/.env.
+    For local development, run via 'agentcore dev' which loads agentcore/.env.local.
     """
     if os.getenv("LOCAL_DEV") == "1":
         api_key = os.getenv(IDENTITY_ENV_VAR)
