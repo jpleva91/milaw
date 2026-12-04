@@ -1,0 +1,588 @@
+data: {"event": {"messageStart": {"role": "assistant"}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "Okay"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": ","}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " user"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " wants"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " me"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " to"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " use"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " add"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "_numbers"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " tool"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " to"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " add"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "1"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "7"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " and"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "5"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " Let"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " me"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " check"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " tools"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " provided"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " The"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " function"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " add"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "_numbers"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " takes"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " two"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " integers"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": ","}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " a"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " and"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " b"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " So"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " I"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " need"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " to"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " call"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " function"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " with"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " a"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "="}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "1"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "7"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " and"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " b"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "="}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "5"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " The"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " sum"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " should"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " be"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "4"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " Then"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " I"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " just"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " present"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " result"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " clearly"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": ".\n"}}}}}
+
+data: {"event": {"contentBlockStop": {}}}
+
+data: {"event": {"contentBlockStart": {"start": {"toolUse": {"name": "add_numbers", "toolUseId": "call_4tcuvp2p"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"toolUse": {"input": "{\"a\":17,\"b\":25}"}}}}}
+
+data: {"event": {"contentBlockStop": {}}}
+
+data: {"event": {"messageStop": {"stopReason": "tool_use"}}}
+
+data: {"event": {"metadata": {"usage": {"inputTokens": 1063, "outputTokens": 107, "totalTokens": 1170}, "metrics": {"latencyMs": 0}}}}
+
+data: {"event": {"messageStart": {"role": "assistant"}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "Okay"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": ","}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " so"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " user"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " asked"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " me"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " to"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " use"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " add"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "_numbers"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " tool"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " to"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " add"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "1"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "7"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " and"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "5"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " Let"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " me"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " check"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " tool"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "'s"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " function"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " The"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " tool"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " is"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " supposed"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " to"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " return"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " sum"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " of"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " two"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " numbers"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " The"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " parameters"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " are"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " a"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " and"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " b"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": ","}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " both"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " integers"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": ".\n\n"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "I"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " called"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " function"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " with"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " a"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "="}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "1"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "7"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " and"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " b"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "="}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "5"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " The"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " response"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " came"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " back"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " as"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "4"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " Wait"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": ","}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "1"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "7"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " plus"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "5"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " is"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "4"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "?"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " Let"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " me"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " do"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " math"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " again"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "1"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "7"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " +"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "5"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": ":"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "1"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "0"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "+"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "0"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " is"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "3"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "0"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": ","}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "7"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "+"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "5"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " is"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "1"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": ","}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " so"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "3"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "0"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "+"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "1"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " is"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "4"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " Yeah"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": ","}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " that"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "'s"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " correct"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " \n\n"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "So"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " result"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " is"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " "}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "4"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "2"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " The"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " user"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " probably"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " just"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " wants"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " answer"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " confirmed"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " I"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " should"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " state"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " result"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " clearly"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " No"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " need"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " for"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " extra"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " steps"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " here"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " since"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " tool"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " worked"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " correctly"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": "."}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " Just"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " present"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " sum"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " as"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " the"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " final"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": " answer"}}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"reasoningContent": {"text": ".\n"}}}}}
+
+data: {"event": {"contentBlockStop": {}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": "The"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": " result"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": " of"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": " adding"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": " "}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": "1"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": "7"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": " and"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": " "}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": "2"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": "5"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": " is"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": " **"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": "4"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": "2"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": "**"}}}}
+
+data: {"event": {"contentBlockDelta": {"delta": {"text": "."}}}}
+
+data: {"event": {"contentBlockStop": {}}}
+
+data: {"event": {"messageStop": {"stopReason": "end_turn"}}}
+
+data: {"event": {"metadata": {"usage": {"inputTokens": 1103, "outputTokens": 212, "totalTokens": 1315}, "metrics": {"latencyMs": 0}}}}
+

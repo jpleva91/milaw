@@ -1,0 +1,332 @@
+/* Spec-01 asks for IBM Plex Mono at the top of the app's stylesheet. */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@200;300;400;500&display=block");
+
+/* Layout for the chat console. The look of every control comes from the
+   Spec-01 skin; this file only places them and styles the transcript, which
+   is this app's own content on the kit's screen. */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+[data-app] {
+  box-sizing: border-box;
+  height: 100dvh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  gap: 8px;
+  max-width: 760px;
+  margin-inline: auto;
+  padding: 12px 12px calc(12px + env(safe-area-inset-bottom));
+}
+
+[data-app] [data-kit="module"] {
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+}
+
+[data-app] [data-kit="caption"] {
+  margin: 0;
+}
+
+/* The field's label repeats the module caption here, so it's kept for
+   screen readers only. */
+[data-app-session-keys] [data-kit="field"] > [data-kit="label"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+[data-app-plate] {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 4px;
+
+  & strong {
+    font: 200 20px var(--sans);
+    letter-spacing: 0.04em;
+  }
+
+  /* The switch prints OFF and ON beside itself, outside its own box. */
+  & [data-kit="switch-row"] {
+    flex: none;
+    margin-inline: 30px 26px;
+  }
+
+  & > span:nth-of-type(2) {
+    flex: 1;
+    min-width: 0;
+    font: var(--label);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--dim);
+  }
+}
+
+[data-app-power] {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #c9c9c3;
+  box-shadow: inset 0 1px 1px rgb(0 0 0 / 0.25);
+
+  &[data-on] {
+    background: var(--key-lamp);
+    box-shadow: 0 0 6px var(--key-lamp);
+  }
+}
+
+[data-app-session-row] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+[data-app-session-keys] {
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  padding: 2px 2px 6px;
+}
+
+[data-app-session-id] {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font: var(--label);
+  color: var(--dim);
+  text-transform: none;
+}
+
+[data-app-screen] {
+  & [data-kit="display"] {
+    flex: 1;
+    min-height: 0;
+    grid-template-rows: minmax(0, 1fr);
+  }
+
+  & [data-kit="display-bezel"] {
+    display: grid;
+    min-height: 0;
+  }
+
+  & [data-kit="display-screen"] {
+    min-height: 0;
+    display: grid;
+  }
+}
+
+[data-app-readouts],
+[data-app-keys] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+[data-app-readouts] [data-kit="badge"] {
+  margin-inline-start: auto;
+}
+
+[data-app-prompt-row] {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+
+  & [data-kit="field"] {
+    flex: 1;
+    min-width: 0;
+  }
+
+  & textarea {
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    min-height: 96px;
+    max-height: 30dvh;
+    field-sizing: content;
+  }
+}
+
+/* Below 16px, iOS Safari zooms the page when the field takes focus. The
+   skin sets the input's size with :not(#_) to win specificity, so this does too. */
+[data-app] [data-app-prompt-row] textarea:not(#_):not(#_):not(#_) {
+  font-size: 16px;
+}
+
+[data-app-keys] {
+  flex-direction: column;
+}
+
+/* The transcript, printed on the screen. */
+[data-transcript] {
+  --glow: var(--key-glow);
+  overflow-y: auto;
+  padding: 14px 14px 18px;
+  color: #e8e6df;
+  font: 400 13px/1.55 var(--sans);
+  text-transform: none;
+  overflow-wrap: anywhere;
+  outline: none;
+
+  & ol:not([data-md] ol),
+  & li[data-row] {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  & li[data-row] {
+    display: grid;
+    grid-template-columns: 14px minmax(0, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  & [data-row="user"] {
+    color: #a9a79f;
+    white-space: pre-wrap;
+  }
+
+  & [data-row="error"],
+  & [data-row="tool-result"][data-status="error"] {
+    color: #ff7a66;
+  }
+
+  & [data-local-notice] {
+    margin: 0 0 12px;
+    padding: 6px 8px;
+    border: 1px dashed #8a6d2f;
+    color: #e0b85c;
+    font-size: 12px;
+  }
+
+  & [data-row="note"],
+  & [data-args],
+  & [data-empty] {
+    color: #8b8982;
+  }
+
+  & [data-row="think"] {
+    color: #8b8982;
+    font-style: italic;
+
+    & summary {
+      cursor: pointer;
+      list-style: none;
+    }
+
+    & summary::-webkit-details-marker {
+      display: none;
+    }
+
+    & summary::after {
+      content: " +";
+    }
+
+    & details[open] summary::after {
+      content: " -";
+    }
+
+    & pre {
+      margin: 6px 0 0;
+      padding-left: 10px;
+      border-left: 1px solid #3a3935;
+      font: inherit;
+      white-space: pre-wrap;
+    }
+
+    & [data-lamp] {
+      background: var(--glow);
+    }
+  }
+
+  & [data-lamp] {
+    width: 6px;
+    height: 6px;
+    margin-top: 7px;
+    border-radius: 50%;
+    background: #55544f;
+  }
+
+  & [data-row="tool"] [data-lamp] {
+    background: #3fcf7c;
+  }
+
+  & [data-live] [data-lamp] {
+    background: var(--glow);
+    box-shadow: 0 0 6px var(--glow);
+    animation: lamp 1s ease-in-out infinite;
+  }
+
+  & [data-md] {
+    & p,
+    & ul,
+    & ol,
+    & pre {
+      margin: 0 0 8px;
+    }
+
+    & :last-child {
+      margin-bottom: 0;
+    }
+
+    & h3,
+    & h4,
+    & h5 {
+      margin: 10px 0 6px;
+      font: inherit;
+      font-weight: 500;
+      color: var(--glow);
+    }
+
+    & ul,
+    & ol {
+      padding-left: 22px;
+    }
+
+    & strong {
+      font-weight: 500;
+      color: #fff;
+    }
+
+    & code {
+      padding: 0 4px;
+      border-radius: 3px;
+      background: rgb(255 255 255 / 0.12);
+    }
+
+    & pre {
+      padding: 8px 10px;
+      border-radius: 4px;
+      background: rgb(255 255 255 / 0.08);
+      overflow-x: auto;
+    }
+
+    & pre code {
+      padding: 0;
+      background: none;
+    }
+  }
+}
+
+@keyframes lamp {
+  50% {
+    opacity: 0.3;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-transcript] [data-live] [data-lamp] {
+    animation: none;
+  }
+}
