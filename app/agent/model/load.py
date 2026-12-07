@@ -32,5 +32,5 @@ def load_model() -> OpenAIModel:
     """Get authenticated OpenAI model client."""
     return OpenAIModel(
         client_args={"api_key": _get_api_key(), "base_url": "http://localhost:11434/v1"},
-        model_id="qwen3:14b",
+        model_id="inkling-2-mini:26b-a5b-iq4_NL",
     )
