@@ -17,7 +17,7 @@ The agent talks to a model served by [Ollama](https://ollama.com) on your own ma
 - Python 3.10 or later and [uv](https://docs.astral.sh/uv/)
 - Node.js 24 or later
 - The AgentCore CLI: `npm install -g @aws/agentcore`
-- Ollama, with the model pulled: `ollama pull qwen3:14b`
+- Ollama 0.40.21 or later, with the model pulled: `ollama pull inkling-2-mini:26b-a5b-iq4_NL`. The model is a 19 GB download and uses about 22 GB of GPU memory at Ollama's default 32k context, so it needs a 24 GB card. To use a smaller model, change `model_id` in `app/agent/model/load.py`.
 
 Ollama needs no API key, but the agent expects one to be set. Put a placeholder in `agentcore/.env.local`, which git ignores:
 

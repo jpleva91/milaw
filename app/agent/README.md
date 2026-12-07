@@ -3,7 +3,7 @@
 A Strands agent on the AgentCore runtime. The [README at the repository root](../../README.md) says how to run it.
 
 - `main.py`: the entrypoint. It holds the system prompt, builds one agent per session, and streams the model's output.
-- `model/load.py`: the model. It is an OpenAI-compatible client pointed at Ollama on `localhost:11434`.
+- `model/load.py`: the model. It is an OpenAI-compatible client pointed at Ollama on `localhost:11434`. The model is `inkling-2-mini:26b-a5b-iq4_NL`.
 - `memory/session.py`: AgentCore Memory, used only when deployed. Locally a conversation lives in the running process and is gone when it stops.
 - `parse.py`: reads and checks the request body.
 
